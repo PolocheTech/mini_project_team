@@ -1,2 +1,3 @@
 # mini_project_team
-Project to improve efficiency and customer service in a neighborhood store.
+El proyecto presente busca gestionar y manejar de manera mas eficiente los productos e inventario de una tienda de abarrotes en un barrio local 
+
